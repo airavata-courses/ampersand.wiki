@@ -9,7 +9,7 @@ Our Team:
 **Napkin Diagram:**
 
 **Architecture Diagram:**
-
+![](C:\Users\Dhruti\Downloads\ADS_Project1_Architecture.drawio.png)
 **Steps to run each microservice:**
 
 _Frontend_
