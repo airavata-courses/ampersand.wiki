@@ -12,8 +12,13 @@ Our Team:
 
 **Steps to run each microservice:**
 _Frontend_
+
 _API Gateway_
+
 _Google OAuth_
+
 _MongoDB_
+
 _Data Plotting_
+
 _Data Ingestor_
