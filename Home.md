@@ -1,4 +1,4 @@
-![](file:///C:/Users/Dhruti/ADS/ampersand.wiki/images/ADS_Project1_Architecture.drawio.png)Welcome to the ampersand wiki!
+Welcome to the ampersand wiki!
 
 Our Team:
 
