@@ -11,6 +11,7 @@ Our Team:
 **Architecture Diagram:**
 
 **Steps to run each microservice:**
+
 _Frontend_
 
 _API Gateway_
