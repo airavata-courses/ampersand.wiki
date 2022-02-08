@@ -8,10 +8,11 @@ Our Team:
 
 **Napkin Diagram:**
 ![](https://github.com/airavata-courses/ampersand/blob/3e886149506ab13bc6ca42e88bbf66ba27f5ec80/NapkinDiagram.jpeg)
+
 **Architecture Diagram:**
 ![](https://github.com/airavata-courses/ampersand/blob/12b1ccbe5724c54b18349ebc2ced70b7b07f535b/ADS_Project1_Architecture.drawio.png)
 
-## This branch consists of 6 microservices. Click on the arrow for more information about each microservice
+## The branch **release/project-milestone-1** consists of 6 microservices. Click on the arrow for more information about each microservice
 <details>
            <summary>account-service</summary>
            <p>Contains google-authentication for user</p>
