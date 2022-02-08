@@ -14,23 +14,27 @@ Our Team:
 ## This branch consists of 5 microservices.
 <details>
            <summary>account-service</summary>
-           <p>Contains google-authentication for user</p>
+           <p>Contains google-authentication for user written in **Javascript**</p>
 </details>
 <details>
            <summary>greetings-service</summary>
-           <p>Fetches username from google-authentication service</p>
+           <p>Fetches username from google-authentication service written in **Javascript**</p>
 </details>
 <details>
            <summary>data-ingestor</summary>
-           <p>Fetches URL from AWS</p>
+           <p>Fetches URL from AWS written in **Python**</p>
 </details>
 <details>
            <summary>data-plotting</summary>
-           <p>Plots the image from file</p>
+           <p>Plots the image from file written in **Python**</p>
+</details>
+<details>
+           <summary>radar-station</summary>
+           <p>Gets the equivalent radar station code for the queried city written in **Java**</p>
 </details>
 <details>
            <summary>database</summary>
-           <p>Keeps record of all user history</p>
+           <p>Keeps record of all user history. This service is also the API Gateway of our application. It redirects all the requests from the frontend to all other microservices and connects with DB to store and retrieve user history. It's written in **Javascript**</p>
 </details>
 
 Pre-requisites
@@ -53,7 +57,7 @@ Pre-requisites
     > cd data-ingestor <br/>
     > docker build -t data-ingestor-image . <br/>
     > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image <br/>
-    > OR (to run without docker execute below 3 steps) <br/>
+    > **OR (to run without docker execute below 3 steps) **<br/>
     > cd data-ingestor <br/>
     > pip install -r requirements.txt <br/>
     > python -m uvicorn app.data_ingestor:app --reload --port 81 <br/>
@@ -62,12 +66,18 @@ Pre-requisites
     > cd data-plotting <br/>
     > docker build -t data-plotting-image .<br/>
     > docker run -d --name adscontainer -p 82:82 data-plotting-image <br/>
-    > OR (to run without docker execute below 3 steps) <br/>
+    > **OR (to run without docker execute below 3 steps)** <br/>
     > cd data-plotting <br/>
     > pip install -r requirements.txt  <br/>
     > python -m uvicorn app.main:app --reload --port 82 <br/>
 
-5. Deploy database
+5. Deploy radar-station
+    > Download Eclipse
+    > Open exisiting project (open the radar-station project that you just cloned)
+    > Right click on Application.java file and select Run as Java application (it is in src->java->main->nexraddata->Application.java)
+    > Now the microservice should be up and running on port 8080
+
+6. Deploy database
     - Open terminal: <br/>
     > Type "mongod" <br/>
     - If above command gives error follow the steps given below for Windows <br/>
@@ -77,9 +87,10 @@ Pre-requisites
     >> Run "mongod" command again<br/>
     - Open another terminal<br/>
     > cd database<br/>
+    > npm i <br/>
     > npm run devStart<br/>
     
-6. Deploy GUI
+7. Deploy GUI
     > cd gui <br/>
     > npm i <br/>
     > npm start <br/>
