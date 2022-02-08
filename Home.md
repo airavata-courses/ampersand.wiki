@@ -56,6 +56,7 @@ Pre-requisites
 
 3. Deploy data-ingestor
     > cd data-ingestor <br/>
+    > Keep your docker engine running in background <br/>
     > docker build -t data-ingestor-image . <br/>
     > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image <br/>
     > **OR (to run without docker execute below 3 steps)** <br/>
@@ -65,6 +66,7 @@ Pre-requisites
 
 4. Deploy data-plotting
     > cd data-plotting <br/>
+    > Keep your docker engine running in background <br/>
     > docker build -t data-plotting-image .<br/>
     > docker run -d --name adscontainer -p 82:82 data-plotting-image <br/>
     > **OR (to run without docker execute below 3 steps)** <br/>
