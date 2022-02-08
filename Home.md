@@ -1,4 +1,4 @@
-Welcome to the ampersand wiki!
+![](https://github.com/airavata-courses/ampersand/blob/12b1ccbe5724c54b18349ebc2ced70b7b07f535b/ADS_Project1_Architecture.drawio.png)Welcome to the ampersand wiki!
 
 Our Team:
 
