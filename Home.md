@@ -7,7 +7,7 @@ Our Team:
 3. Nikhil Kamble
 
 **Napkin Diagram:**
-![](https://github.com/airavata-courses/ampersand/blob/c128d242fdb092d731e90bb561f63d3985bca8ee/NapkinDiagram.jpeg)
+![](https://github.com/airavata-courses/ampersand/blob/3e886149506ab13bc6ca42e88bbf66ba27f5ec80/NapkinDiagram.jpeg)
 **Architecture Diagram:**
 ![](https://github.com/airavata-courses/ampersand/blob/12b1ccbe5724c54b18349ebc2ced70b7b07f535b/ADS_Project1_Architecture.drawio.png)
 
