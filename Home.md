@@ -57,7 +57,7 @@ Pre-requisites
     > cd data-ingestor <br/>
     > docker build -t data-ingestor-image . <br/>
     > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image <br/>
-    > **OR (to run without docker execute below 3 steps) **<br/>
+    > **OR (to run without docker execute below 3 steps)** <br/>
     > cd data-ingestor <br/>
     > pip install -r requirements.txt <br/>
     > python -m uvicorn app.data_ingestor:app --reload --port 81 <br/>
