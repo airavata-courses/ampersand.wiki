@@ -14,27 +14,27 @@ Our Team:
 ## This branch consists of 5 microservices.
 <details>
            <summary>account-service</summary>
-           <p>Contains google-authentication for user written in **Javascript**</p>
+           <p>Contains google-authentication for user written in Javascript</p>
 </details>
 <details>
            <summary>greetings-service</summary>
-           <p>Fetches username from google-authentication service written in **Javascript**</p>
+           <p>Fetches username from google-authentication service written in Javascript</p>
 </details>
 <details>
            <summary>data-ingestor</summary>
-           <p>Fetches URL from AWS written in **Python**</p>
+           <p>Fetches URL from AWS written in Python</p>
 </details>
 <details>
            <summary>data-plotting</summary>
-           <p>Plots the image from file written in **Python**</p>
+           <p>Plots the image from file written in Python</p>
 </details>
 <details>
            <summary>radar-station</summary>
-           <p>Gets the equivalent radar station code for the queried city written in **Java**</p>
+           <p>Gets the equivalent radar station code for the queried city written in Java</p>
 </details>
 <details>
            <summary>database</summary>
-           <p>Keeps record of all user history. This service is also the API Gateway of our application. It redirects all the requests from the frontend to all other microservices and connects with DB to store and retrieve user history. It's written in **Javascript**</p>
+           <p>Keeps record of all user history. This service is also the API Gateway of our application. It redirects all the requests from the frontend to all other microservices and connects with DB to store and retrieve user history. It's written in Javascript</p>
 </details>
 
 Pre-requisites
@@ -72,10 +72,10 @@ Pre-requisites
     > python -m uvicorn app.main:app --reload --port 82 <br/>
 
 5. Deploy radar-station
-    > Download Eclipse
-    > Open exisiting project (open the radar-station project that you just cloned)
-    > Right click on Application.java file and select Run as Java application (it is in src->java->main->nexraddata->Application.java)
-    > Now the microservice should be up and running on port 8080
+    > Download Eclipse <br/>
+    > Open exisiting project (open the radar-station project that you just cloned) <br/>
+    > Right click on Application.java file and select Run as Java application (it is in src->java->main->nexraddata->Application.java) <br/>
+    > Now the microservice should be up and running on port 8080 <br/>
 
 6. Deploy database
     - Open terminal: <br/>
