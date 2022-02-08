@@ -14,27 +14,27 @@ Our Team:
 ## This branch consists of 6 microservices. Click on the arrow for more information about each microservice
 <details>
            <summary>account-service</summary>
-           <p>Contains google-authentication for user written in Javascript</p>
+           <p>Contains google-authentication for user</p>
 </details>
 <details>
            <summary>greetings-service</summary>
-           <p>Fetches username from google-authentication service written in Javascript</p>
+           <p>Fetches username from google-authentication service</p>
 </details>
 <details>
            <summary>data-ingestor</summary>
-           <p>Fetches URL from AWS written in Python</p>
+           <p>Fetches URL from AWS</p>
 </details>
 <details>
            <summary>data-plotting</summary>
-           <p>Plots the image from file written in Python</p>
+           <p>Plots the image from file written</p>
 </details>
 <details>
            <summary>radar-station</summary>
-           <p>Gets the equivalent radar station code for the queried city written in Java</p>
+           <p>Gets the equivalent radar station code for the queried city</p>
 </details>
 <details>
            <summary>database</summary>
-           <p>Keeps record of all user history. This service is also the API Gateway of our application. It redirects all the requests from the frontend to all other microservices and connects with DB to store and retrieve user history. It's written in Javascript</p>
+           <p>Keeps record of all user history. This service is also the API Gateway of our application. It redirects all the requests from the frontend to all other microservices and connects with DB to store and retrieve user history.</p>
 </details>
 
 Pre-requisites
