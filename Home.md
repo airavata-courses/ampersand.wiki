@@ -40,44 +40,44 @@ Pre-requisites
 ## Steps for deploying each service
 
 1. Deploy account-service
-    > cd account-service</br>
-    > npm i</br>
-    > npm start</br>
+    > cd account-service <br/>
+    > npm i <br/>
+    > npm start <br/>
 
 2. Deploy greetings-service.
-    > cd greetings-service</br>
-    > npm i</br>
-    > npm start</br>
+    > cd greetings-service <br/>
+    > npm i <br/>
+    > npm start <br/>
 
 3. Deploy data-ingestor
-    > cd data-ingestor</br>
-    > docker build -t data-ingestor-image .</br>
-    > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image</br>
-    > OR (to run without docker execute below 3 steps)
+    > cd data-ingestor <br/>
+    > docker build -t data-ingestor-image . <br/>
+    > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image <br/>
+    > OR (to run without docker execute below 3 steps) <br/>
     > cd data-ingestor <br/>
     > pip install -r requirements.txt <br/>
     > python -m uvicorn app.data_ingestor:app --reload --port 81 <br/>
 
 4. Deploy data-plotting
-    > cd data-plotting</br>
-    > docker build -t data-plotting-image .</br>
-    > docker run -d --name adscontainer -p 82:82 data-plotting-image</br>
-    > OR (to run without docker execute below 3 steps)
-    > cd data-plotting</br>
+    > cd data-plotting <br/>
+    > docker build -t data-plotting-image .<br/>
+    > docker run -d --name adscontainer -p 82:82 data-plotting-image <br/>
+    > OR (to run without docker execute below 3 steps) <br/>
+    > cd data-plotting <br/>
     > pip install -r requirements.txt  <br/>
     > python -m uvicorn app.main:app --reload --port 82 <br/>
 
 5. Deploy database
-    - Open terminal: 
-    > Type "mongod" </br>
-    - If above command gives error follow the steps given below for Windows</br>
-    >> create directory "data" in C drive</br>
-    >> go inside "data" directory</br>
-    >> create directory "db"</br>
-    >> Run "mongod" command again</br>
-    - Open another terminal</br>
-    > cd database</br>
-    > npm run devStart</br>
+    - Open terminal: <br/>
+    > Type "mongod" <br/>
+    - If above command gives error follow the steps given below for Windows <br/>
+    >> create directory "data" in C drive<br/>
+    >> go inside "data" directory<br/>
+    >> create directory "db"<br/>
+    >> Run "mongod" command again<br/>
+    - Open another terminal<br/>
+    > cd database<br/>
+    > npm run devStart<br/>
     
 6. Deploy GUI
     > cd gui <br/>
