@@ -11,16 +11,75 @@ Our Team:
 **Architecture Diagram:**
 ![](https://github.com/airavata-courses/ampersand/blob/12b1ccbe5724c54b18349ebc2ced70b7b07f535b/ADS_Project1_Architecture.drawio.png)
 
-**Steps to run each microservice:**
+## This branch consists of 5 microservices.
+<details>
+           <summary>account-service</summary>
+           <p>Contains google-authentication for user</p>
+</details>
+<details>
+           <summary>greetings-service</summary>
+           <p>Fetches username from google-authentication service</p>
+</details>
+<details>
+           <summary>data-ingestor</summary>
+           <p>Fetches URL from AWS</p>
+</details>
+<details>
+           <summary>data-plotting</summary>
+           <p>Plots the image from file</p>
+</details>
+<details>
+           <summary>database</summary>
+           <p>Keeps record of all user history</p>
+</details>
 
-_Frontend_
+Pre-requisites
+- Docker Desktop (Download -> https://www.docker.com/products/docker-desktop)
+- MongoDB (Download -> https://www.mongodb.com/try/download/community)
 
-_API Gateway_
+## Steps for deploying each service
 
-_Google OAuth_
+1. Deploy account-service
+    > cd account-service</br>
+    > npm i</br>
+    > npm start</br>
 
-_MongoDB_
+2. Deploy greetings-service.
+    > cd greetings-service</br>
+    > npm i</br>
+    > npm start</br>
 
-_Data Plotting_
+3. Deploy data-ingestor
+    > cd data-ingestor</br>
+    > docker build -t data-ingestor-image .</br>
+    > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image</br>
+    > OR (to run without docker execute below 3 steps)
+    > cd data-ingestor <br/>
+    > pip install -r requirements.txt <br/>
+    > python -m uvicorn app.data_ingestor:app --reload --port 81 <br/>
 
-_Data Ingestor_
+4. Deploy data-plotting
+    > cd data-plotting</br>
+    > docker build -t data-plotting-image .</br>
+    > docker run -d --name adscontainer -p 82:82 data-plotting-image</br>
+    > OR (to run without docker execute below 3 steps)
+    > cd data-plotting</br>
+    > pip install -r requirements.txt  <br/>
+    > python -m uvicorn app.main:app --reload --port 82 <br/>
+
+5. Deploy database
+    - Open terminal: 
+    > Type "mongod" </br>
+    - If above command gives error follow the steps given below for Windows</br>
+    >> create directory "data" in C drive</br>
+    >> go inside "data" directory</br>
+    >> create directory "db"</br>
+    >> Run "mongod" command again</br>
+    - Open another terminal</br>
+    > cd database</br>
+    > npm run devStart</br>
+    
+6. Deploy GUI
+    > cd gui</br>
+    > npm i</br>
+    > npm start</br>
