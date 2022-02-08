@@ -80,6 +80,6 @@ Pre-requisites
     > npm run devStart</br>
     
 6. Deploy GUI
-    > cd gui</br>
-    > npm i</br>
-    > npm start</br>
+    > cd gui <br/>
+    > npm i <br/>
+    > npm start <br/>
