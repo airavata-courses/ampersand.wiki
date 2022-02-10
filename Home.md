@@ -1,18 +1,21 @@
-Welcome to the ampersand wiki!
+# Welcome to the ampersand wiki
 
-Our Team:
+## Our Team:
 
+```
 1. Aditi Pednekar
 2. Dhruti Patel
 3. Nikhil Kamble
+```
 
-**Napkin Diagram:**
+### Napkin Diagram: <br/>
 ![](https://github.com/airavata-courses/ampersand/blob/3e886149506ab13bc6ca42e88bbf66ba27f5ec80/NapkinDiagram.jpeg)
 
-**Architecture Diagram:**
+### Architecture Diagram: <br/>
 ![](https://github.com/airavata-courses/ampersand/blob/12b1ccbe5724c54b18349ebc2ced70b7b07f535b/ADS_Project1_Architecture.drawio.png)
 
-## The branch **release/project-milestone-1** consists of 6 microservices. Click on the arrow for more information about each microservice
+## Our release branch " **release/project-milestone-1** " consists of 6 microservices. Click on the arrow for more information about each microservice
+
 <details>
            <summary>account-service</summary>
            <p>Contains google-authentication for user</p>
@@ -45,24 +48,30 @@ Our Team:
            <p>Technologies Used - Express JS, Axios, Mongo DB</p>
 </details>
 
-Pre-requisites
+### Pre-requisites
 - Docker Desktop (Download -> https://www.docker.com/products/docker-desktop)
 - MongoDB (Download -> https://www.mongodb.com/try/download/community)
 
-## Steps for deploying each service
+## Steps for deploying each service (open new terminal for each service)
 
-1. Deploy account-service
-    > cd account-service <br/>
-    > npm i <br/>
-    > npm start <br/>
+#### [Step 0] - Clone our repo and switch to our release branch (**release/project-milestone-1**)
 
-2. Deploy greetings-service.
-    > cd greetings-service <br/>
-    > npm i <br/>
-    > npm start <br/>
+#### [Step 1] - Deploy account-service
 
-3. Deploy data-ingestor
-    > cd data-ingestor <br/>
+```
+cd account-service
+npm i
+npm start
+```
+
+#### [Step 2] - Deploy greetings-service
+```
+cd greetings-service
+npm i
+npm start
+```
+
+#### [Step 3] - Deploy data-ingestorcd data-ingestor <br/>
     > Keep your docker engine running in background <br/>
     > docker build -t data-ingestor-image . <br/>
     > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image <br/>
