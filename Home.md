@@ -52,9 +52,11 @@
 - Docker Desktop (Download -> https://www.docker.com/products/docker-desktop)
 - MongoDB (Download -> https://www.mongodb.com/try/download/community)
 
-## Steps for deploying each service (open new terminal for each service)
+## Steps for deploying each service (please open new terminal for each step/service in our release-branch)
 
 #### [Step 0] - Clone our repo and switch to our release branch (**release/project-milestone-1**)
+
+<hr/>
 
 #### [Step 1] - Deploy account-service
 
@@ -64,6 +66,8 @@ npm i
 npm start
 ```
 
+<hr/>
+
 #### [Step 2] - Deploy greetings-service
 ```
 cd greetings-service
@@ -71,45 +75,96 @@ npm i
 npm start
 ```
 
-#### [Step 3] - Deploy data-ingestorcd data-ingestor <br/>
-    > Keep your docker engine running in background <br/>
-    > docker build -t data-ingestor-image . <br/>
-    > docker run -d --name adscontainer1 -p 81:81 data-ingestor-image <br/>
-    > **OR (to run without docker execute below 3 steps)** <br/>
-    > cd data-ingestor <br/>
-    > pip install -r requirements.txt <br/>
-    > python -m uvicorn app.data_ingestor:app --reload --port 81 <br/>
+<hr/>
 
-4. Deploy data-plotting
-    > cd data-plotting <br/>
-    > Keep your docker engine running in background <br/>
-    > docker build -t data-plotting-image .<br/>
-    > docker run -d --name adscontainer -p 82:82 data-plotting-image <br/>
-    > **OR (to run without docker execute below 3 steps)** <br/>
-    > cd data-plotting <br/>
-    > pip install -r requirements.txt  <br/>
-    > python -m uvicorn app.main:app --reload --port 82 <br/>
+#### [Step 3] - Deploy data-ingestor
+```
+cd data-ingestor
+```
 
-5. Deploy radar-station
-    > Download Eclipse <br/>
-    > Open exisiting project (open the radar-station project that you just cloned) <br/>
-    > Right click on Application.java file and select Run as Java application (it is in src->java->main->nexraddata->Application.java) <br/>
-    > Now the microservice should be up and running on port 8080 <br/>
+Keep your docker engine running in background <br/>
 
-6. Deploy database
-    - Open terminal: <br/>
-    > Type "mongod" <br/>
-    - If above command gives error follow the steps given below for Windows <br/>
-    >> create directory "data" in C drive<br/>
-    >> go inside "data" directory<br/>
-    >> create directory "db"<br/>
-    >> Run "mongod" command again<br/>
-    - Open another terminal<br/>
-    > cd database<br/>
-    > npm i <br/>
-    > npm run devStart<br/>
-    
-7. Deploy GUI
-    > cd gui <br/>
-    > npm i <br/>
-    > npm start <br/>
+```
+docker build -t data-ingestor-image .
+docker run -d --name adscontainer1 -p 81:81 data-ingestor-image
+```
+
+**OR (to run without docker execute below 3 steps)** <br/>
+
+```
+cd data-ingestor
+pip install -r requirements.txt
+python -m uvicorn app.data_ingestor:app --reload --port 81
+```
+
+<hr/>
+
+#### [Step 4] - Deploy data-plotting
+```
+cd data-plotting
+```
+
+Keep your docker engine running in background <br/>
+
+```
+docker build -t data-plotting-image .
+docker run -d --name adscontainer -p 82:82 data-plotting-image
+```    
+
+> **OR (to run without docker execute below 3 steps)** <br/>
+
+```
+cd data-plotting
+pip install -r requirements.txt
+python -m uvicorn app.main:app --reload --port 82
+```
+
+<hr/>
+
+#### [Step 5] - Deploy radar-station
+```
+    > Download Eclipse
+    > Open exisiting project (open the radar-station project that you just cloned)
+    > Right click on Application.java file and select Run as Java application (it is in src->java->main->nexraddata->Application.java)
+    > Now the microservice should be up and running on port 8080
+```
+
+<hr/>
+
+#### [Step 6] - Deploy database
+
+Open terminal and run below command: <br/>
+```
+$ mongod
+```
+
+#### If above command gives error follow the steps given below exclusively for Windows - <br/>
+```
+    >> create directory "data" in C drive
+    >> go inside "data" directory
+    >> create directory "db"
+```
+
+Open terminal and run below command again: <br/>
+```
+$ mongod
+```
+
+#### Open another terminal and run below commands - <br/>
+```
+cd database
+npm i
+npm run devStart
+```
+ 
+<hr/>
+
+#### [Step 7] - Deploy GUI
+
+```
+cd gui
+npm i
+npm start
+```
+
+<hr/>
