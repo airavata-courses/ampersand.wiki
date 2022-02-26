@@ -43,7 +43,7 @@
 
 </details>
 <details>
-           <summary>database</summary>
+           <summary>api-gateway</summary>
            <p>Keeps record of all user history. This service is also the API Gateway of our application. It redirects all the requests from the frontend to all other microservices and connects with DB to store and retrieve user history.</p>
            <p>Technologies Used - Express JS, Axios, Mongo DB</p>
 </details>
@@ -131,7 +131,7 @@ python -m uvicorn app.main:app --reload --port 82
 
 <hr/>
 
-#### [Step 6] - Deploy database
+#### [Step 6] - Deploy api-gateway
 
 Open terminal and run below command: <br/>
 ```
@@ -152,7 +152,7 @@ $ mongod
 
 #### Open another terminal and run below commands - <br/>
 ```
-cd database
+cd api-gateway
 npm i
 npm run devStart
 ```
