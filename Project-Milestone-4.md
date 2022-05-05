@@ -2,7 +2,7 @@
 Below is the google doc mentioning our approaches for Custos Deployment in detail <br/>
 [Custos Deployment Approches](https://docs.google.com/document/d/1SSkCBZdkVknFrmvEZeA0VYowpZs9VmVyK-KzLB4DbBc/edit?usp=sharing)
 
-## Custos Testing Strategies
+## Custos Python SDK demonstration
 Below is the google doc demonstrating our Custos Python SDK installation and functioning <br/>
 [Custos Python SDK](https://docs.google.com/document/d/12gVUjNto1_al1deawLVINhaqZdA3MXD5CHvb89OCsDQ/edit?usp=sharing)  
 
