@@ -49,7 +49,10 @@ Secret Management API's <br/>
 ![image](https://user-images.githubusercontent.com/48242969/167064551-cbb84f83-fafa-41e4-a584-7ce337fd5143.png)
 ![image](https://user-images.githubusercontent.com/48242969/167064582-fc10715d-1a79-464f-8d6a-577bc8256856.png)
 
-### Feedback on Deployment Architecture
+### Feedback on Custos Deployment Architecture
+* Need of loggers and tracers in various microservices of Custos. This will make issue tracking easier for developers and testers of the application.
+* After load testing create user and group API's we observed that they had lots of performance issues. After having approximately 50-100 parallel users this 2 API's started to fail intermittently.
+
 Below is the google doc mentioning load test results for few of the API's of Custos tested individually. <br/>
 [Custos Testing](https://docs.google.com/document/d/1yOz0Wns5ImEtR8BGlwEaKLN-Co3zIlofVDzodMoWaZQ/edit?usp=sharing) <br/>
 
