@@ -41,6 +41,14 @@ User Management API's <br/>
 ![image](https://user-images.githubusercontent.com/48242969/167063295-b3252bd6-80f6-4cfe-a7f9-10b78ada379b.png)
 
 Secret Management API's <br/>
+![image](https://user-images.githubusercontent.com/48242969/167064403-f89067f1-716c-499c-8a5e-e988b5b4a8eb.png)
+![image](https://user-images.githubusercontent.com/48242969/167064416-840ea703-3738-4fdd-ad64-9f663438d64e.png)
+![image](https://user-images.githubusercontent.com/48242969/167064443-b65d5ec4-54db-4f71-ab3d-d703191da83d.png)
+![image](https://user-images.githubusercontent.com/48242969/167064476-ee40af0d-7834-4856-ab8e-0f114f3c9a64.png)
+![image](https://user-images.githubusercontent.com/48242969/167064511-1a2b17b6-dc7f-4ef4-9949-67dd3be986ca.png)
+![image](https://user-images.githubusercontent.com/48242969/167064551-cbb84f83-fafa-41e4-a584-7ce337fd5143.png)
+![image](https://user-images.githubusercontent.com/48242969/167064582-fc10715d-1a79-464f-8d6a-577bc8256856.png)
+
 ### Feedback on Deployment Architecture
 Below is the google doc mentioning load test results for few of the API's of Custos tested individually. <br/>
 [Custos Testing](https://docs.google.com/document/d/1yOz0Wns5ImEtR8BGlwEaKLN-Co3zIlofVDzodMoWaZQ/edit?usp=sharing) <br/>
