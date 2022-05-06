@@ -30,6 +30,12 @@ Secret Management API's <br/>
 ![image](https://user-images.githubusercontent.com/48242969/167062182-0afdccdf-0ceb-4b69-8917-24dfd00bd37b.png) <br/>
 ![image](https://user-images.githubusercontent.com/48242969/167062218-81d8a207-6743-450c-8237-6d59e21c1a86.png) <br/>
 
+Group Management API's <br/>
+![image](https://user-images.githubusercontent.com/48242969/167073134-6bb2fca5-f566-4b93-812f-9878db418e92.png)
+![image](https://user-images.githubusercontent.com/48242969/167073161-621596c1-065b-4be5-9a64-95ac1576f1e6.png)
+![image](https://user-images.githubusercontent.com/48242969/167073191-cb2dafd0-c4e0-4b34-8ac3-f9bda5b6a01a.png)
+![image](https://user-images.githubusercontent.com/48242969/167073243-ac21512a-09b9-4002-a9f7-5ac416da3d9c.png)
+
 ### Stress Testing
 User Management API's <br/>
 ![image](https://user-images.githubusercontent.com/48242969/167063013-d43c2ed7-1923-4253-90b8-40b7dcb9bacb.png)
@@ -48,6 +54,13 @@ Secret Management API's <br/>
 ![image](https://user-images.githubusercontent.com/48242969/167064511-1a2b17b6-dc7f-4ef4-9949-67dd3be986ca.png)
 ![image](https://user-images.githubusercontent.com/48242969/167064551-cbb84f83-fafa-41e4-a584-7ce337fd5143.png)
 ![image](https://user-images.githubusercontent.com/48242969/167064582-fc10715d-1a79-464f-8d6a-577bc8256856.png)
+
+Group Management API's <br/>
+![image](https://user-images.githubusercontent.com/48242969/167073309-771218e3-c7f8-4f96-841f-2ddc2faecd28.png)
+![image](https://user-images.githubusercontent.com/48242969/167073326-ea56dbfb-418c-4735-84f5-f6c2a6a8f9da.png)
+![image](https://user-images.githubusercontent.com/48242969/167073371-21e4f2e3-1fbf-4e24-a858-7f76ddb4b788.png)
+![image](https://user-images.githubusercontent.com/48242969/167073403-b5d93359-fe12-4920-855b-b9191d942ccf.png)
+![image](https://user-images.githubusercontent.com/48242969/167073470-4f31b8e3-908b-4f8c-aceb-0ae46ba1ad48.png)
 
 ### Feedback on Custos Deployment Architecture
 * Need of loggers and tracers in various microservices of Custos. This will make issue tracking easier for developers and testers of the application.
