@@ -32,6 +32,14 @@ Secret Management API's <br/>
 
 ### Stress Testing
 User Management API's <br/>
+![image](https://user-images.githubusercontent.com/48242969/167063013-d43c2ed7-1923-4253-90b8-40b7dcb9bacb.png)
+![image](https://user-images.githubusercontent.com/48242969/167063045-22fad15c-858f-4136-89dd-621074dc34c4.png)
+![image](https://user-images.githubusercontent.com/48242969/167063138-624feb9a-c304-4b8b-b3d5-c334efc9fbb0.png)
+![image](https://user-images.githubusercontent.com/48242969/167063172-a0b82138-c543-4bab-af3e-815073f9b46d.png)
+![image](https://user-images.githubusercontent.com/48242969/167063231-f8e5c79d-6a91-48b7-bc6d-e28391152038.png)
+![image](https://user-images.githubusercontent.com/48242969/167063258-7fcbc27e-9fdb-458c-82ef-b9e98d080267.png)
+![image](https://user-images.githubusercontent.com/48242969/167063295-b3252bd6-80f6-4cfe-a7f9-10b78ada379b.png)
+
 Secret Management API's <br/>
 ### Feedback on Deployment Architecture
 Below is the google doc mentioning load test results for few of the API's of Custos tested individually. <br/>
