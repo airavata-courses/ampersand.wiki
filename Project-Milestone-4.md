@@ -7,7 +7,7 @@ Below is the google doc demonstrating our Custos Python SDK installation and fun
 [Custos Python SDK](https://docs.google.com/document/d/12gVUjNto1_al1deawLVINhaqZdA3MXD5CHvb89OCsDQ/edit?usp=sharing)  
 
 ## Custos Testing Strategies
-Below is the google doc mentioning our testing strategy and test results for Custos Deployment architecture <br/>
+Below is the google doc mentioning load test results for few of the API's of Custos tested individually. <br/>
 [Custos Testing](https://docs.google.com/document/d/1yOz0Wns5ImEtR8BGlwEaKLN-Co3zIlofVDzodMoWaZQ/edit?usp=sharing) <br/>
 
 For very detailed testing reports checkout to below branch and open .html reports present in each folder in your browser. <br/>
